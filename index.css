@@ -1,0 +1,33 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #b8860b;
+  --gold-light: #d4a94b;
+  --ivory: #faf8f5;
+  --warm: #f4efe6;
+  --brown: #2c2416;
+  --muted: #8a7a68;
+  --green: #3d7a5c;
+  --red: #9c3a2e;
+  --orange: #c26a1a;
+  --border: #e0d8cc;
+  --shadow: 0 2px 12px rgba(44,36,22,0.07);
+}
+
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  background: var(--ivory);
+  color: var(--brown);
+  min-height: 100vh;
+}
+
+.sans { font-family: 'Jost', sans-serif; }
+
+input, select, textarea, button {
+  font-family: 'Jost', sans-serif;
+  outline: none;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--warm); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
